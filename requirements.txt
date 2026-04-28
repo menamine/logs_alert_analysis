@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-openai
+pydantic
+python-dotenv
+python-multipart
+pandas
+ipython

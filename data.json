@@ -1,0 +1,3057 @@
+{
+    "generated_at": "2026-04-28T07:37:05.249816+00:00",
+    "summary": {
+        "analysis_period": {
+            "from": "2023-10-01T12:00:00+00:00",
+            "to": "2023-10-11T21:30:00+00:00"
+        },
+        "total_records": 500,
+        "anomaly_count": 142,
+        "critical_count": 77,
+        "warning_count": 65,
+        "most_affected_metrics": [
+            [
+                "error_rate",
+                46
+            ],
+            [
+                "latency_ms",
+                45
+            ],
+            [
+                "memory_usage",
+                43
+            ],
+            [
+                "cpu_usage",
+                43
+            ],
+            [
+                "disk_usage",
+                42
+            ],
+            [
+                "temperature_celsius",
+                42
+            ],
+            [
+                "io_wait",
+                42
+            ]
+        ]
+    },
+    "incidents": [
+        {
+            "id": 1,
+            "start": "2023-10-01T12:00:00+00:00",
+            "end": "2023-10-01T12:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-01T12:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "start": "2023-10-01T15:00:00+00:00",
+            "end": "2023-10-01T19:30:00+00:00",
+            "duration_minutes": 270.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "latency_ms",
+                "error_rate",
+                "memory_usage",
+                "cpu_usage"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 8,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-01T15:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T15:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T16:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T16:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T17:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T17:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T19:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T19:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "start": "2023-10-01T22:00:00+00:00",
+            "end": "2023-10-01T22:30:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-01T22:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-01T22:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "start": "2023-10-02T02:00:00+00:00",
+            "end": "2023-10-02T03:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-02T02:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T03:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "start": "2023-10-02T05:30:00+00:00",
+            "end": "2023-10-02T05:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "critical",
+            "affected_metrics": [],
+            "services_degraded": [
+                "database"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-02T05:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "start": "2023-10-02T08:00:00+00:00",
+            "end": "2023-10-02T13:00:00+00:00",
+            "duration_minutes": 300.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 5,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-02T08:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T09:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T10:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T12:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T13:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "start": "2023-10-02T16:00:00+00:00",
+            "end": "2023-10-02T19:30:00+00:00",
+            "duration_minutes": 210.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 3,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-02T16:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T18:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-02T19:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "start": "2023-10-02T23:00:00+00:00",
+            "end": "2023-10-02T23:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-02T23:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "start": "2023-10-03T01:30:00+00:00",
+            "end": "2023-10-03T06:00:00+00:00",
+            "duration_minutes": 270.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 4,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-03T01:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-03T02:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-03T04:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-03T06:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "start": "2023-10-03T09:00:00+00:00",
+            "end": "2023-10-03T09:30:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-03T09:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-03T09:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "start": "2023-10-03T13:00:00+00:00",
+            "end": "2023-10-03T14:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-03T13:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-03T14:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "start": "2023-10-03T16:30:00+00:00",
+            "end": "2023-10-03T16:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "error_rate",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-03T16:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "start": "2023-10-03T19:00:00+00:00",
+            "end": "2023-10-03T20:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-03T19:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-03T20:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "start": "2023-10-03T23:30:00+00:00",
+            "end": "2023-10-04T00:00:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-03T23:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T00:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "start": "2023-10-04T03:00:00+00:00",
+            "end": "2023-10-04T07:30:00+00:00",
+            "duration_minutes": 270.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 4,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-04T03:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T05:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T06:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T07:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "start": "2023-10-04T10:00:00+00:00",
+            "end": "2023-10-04T10:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-04T10:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "start": "2023-10-04T13:30:00+00:00",
+            "end": "2023-10-04T17:00:00+00:00",
+            "duration_minutes": 210.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 3,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-04T13:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T15:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T17:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 18,
+            "start": "2023-10-04T20:00:00+00:00",
+            "end": "2023-10-05T01:00:00+00:00",
+            "duration_minutes": 300.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 5,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-04T20:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T20:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-04T22:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T00:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T01:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "start": "2023-10-05T03:30:00+00:00",
+            "end": "2023-10-05T03:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "critical",
+            "affected_metrics": [],
+            "services_degraded": [
+                "database"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-05T03:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 20,
+            "start": "2023-10-05T06:00:00+00:00",
+            "end": "2023-10-05T07:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-05T06:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T07:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 21,
+            "start": "2023-10-05T10:30:00+00:00",
+            "end": "2023-10-05T11:00:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-05T10:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T11:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 22,
+            "start": "2023-10-05T13:30:00+00:00",
+            "end": "2023-10-05T17:30:00+00:00",
+            "duration_minutes": 240.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 4,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-05T13:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T14:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T16:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-05T17:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 23,
+            "start": "2023-10-05T21:00:00+00:00",
+            "end": "2023-10-05T21:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-05T21:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 24,
+            "start": "2023-10-06T00:30:00+00:00",
+            "end": "2023-10-06T04:30:00+00:00",
+            "duration_minutes": 240.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 4,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-06T00:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T02:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T04:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T04:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 25,
+            "start": "2023-10-06T07:00:00+00:00",
+            "end": "2023-10-06T07:30:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-06T07:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T07:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 26,
+            "start": "2023-10-06T11:00:00+00:00",
+            "end": "2023-10-06T12:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-06T11:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T12:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 27,
+            "start": "2023-10-06T14:30:00+00:00",
+            "end": "2023-10-06T14:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "critical",
+            "affected_metrics": [],
+            "services_degraded": [
+                "database"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-06T14:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 28,
+            "start": "2023-10-06T17:00:00+00:00",
+            "end": "2023-10-06T22:00:00+00:00",
+            "duration_minutes": 300.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 5,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-06T17:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T18:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T19:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T21:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-06T22:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 29,
+            "start": "2023-10-07T01:00:00+00:00",
+            "end": "2023-10-07T04:30:00+00:00",
+            "duration_minutes": 210.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 3,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-07T01:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T03:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T04:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 30,
+            "start": "2023-10-07T08:00:00+00:00",
+            "end": "2023-10-07T08:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-07T08:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 31,
+            "start": "2023-10-07T10:30:00+00:00",
+            "end": "2023-10-07T18:30:00+00:00",
+            "duration_minutes": 480.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 11,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-07T10:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T11:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T13:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T15:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T15:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T16:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T16:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T17:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T17:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T18:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T18:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 32,
+            "start": "2023-10-07T22:00:00+00:00",
+            "end": "2023-10-07T23:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-07T22:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-07T23:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 33,
+            "start": "2023-10-08T01:30:00+00:00",
+            "end": "2023-10-08T01:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "error_rate",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-08T01:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 34,
+            "start": "2023-10-08T04:00:00+00:00",
+            "end": "2023-10-08T05:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-08T04:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T05:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 35,
+            "start": "2023-10-08T08:30:00+00:00",
+            "end": "2023-10-08T09:00:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-08T08:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T09:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 36,
+            "start": "2023-10-08T12:00:00+00:00",
+            "end": "2023-10-08T19:00:00+00:00",
+            "duration_minutes": 420.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 9,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-08T12:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T14:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T15:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T15:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "memory_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T16:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T16:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T17:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T17:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "latency_ms",
+                        "api_gateway",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "api_gateway",
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-08T19:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 37,
+            "start": "2023-10-08T22:30:00+00:00",
+            "end": "2023-10-09T02:00:00+00:00",
+            "duration_minutes": 210.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 3,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-08T22:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T00:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T02:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 38,
+            "start": "2023-10-09T05:00:00+00:00",
+            "end": "2023-10-09T10:00:00+00:00",
+            "duration_minutes": 300.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 5,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-09T05:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T05:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T07:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T09:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T10:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 39,
+            "start": "2023-10-09T12:30:00+00:00",
+            "end": "2023-10-09T12:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "critical",
+            "affected_metrics": [],
+            "services_degraded": [
+                "database"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-09T12:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 40,
+            "start": "2023-10-09T15:00:00+00:00",
+            "end": "2023-10-09T16:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-09T15:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T16:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 41,
+            "start": "2023-10-09T19:30:00+00:00",
+            "end": "2023-10-09T20:00:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-09T19:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T20:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 42,
+            "start": "2023-10-09T22:30:00+00:00",
+            "end": "2023-10-10T02:30:00+00:00",
+            "duration_minutes": 240.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 4,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-09T22:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-09T23:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T01:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T02:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "start": "2023-10-10T06:00:00+00:00",
+            "end": "2023-10-10T06:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-10T06:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 44,
+            "start": "2023-10-10T09:30:00+00:00",
+            "end": "2023-10-10T13:30:00+00:00",
+            "duration_minutes": 240.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 4,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-10T09:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T11:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T13:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T13:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "latency_ms",
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 45,
+            "start": "2023-10-10T16:00:00+00:00",
+            "end": "2023-10-10T16:30:00+00:00",
+            "duration_minutes": 30.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-10T16:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T16:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 46,
+            "start": "2023-10-10T20:00:00+00:00",
+            "end": "2023-10-10T21:00:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-10T20:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-10T21:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 47,
+            "start": "2023-10-10T23:30:00+00:00",
+            "end": "2023-10-10T23:30:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "critical",
+            "affected_metrics": [],
+            "services_degraded": [
+                "database"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-10T23:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 48,
+            "start": "2023-10-11T02:00:00+00:00",
+            "end": "2023-10-11T07:00:00+00:00",
+            "duration_minutes": 300.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "cache",
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 5,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-11T02:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T03:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T04:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T06:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T07:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 49,
+            "start": "2023-10-11T10:00:00+00:00",
+            "end": "2023-10-11T13:30:00+00:00",
+            "duration_minutes": 210.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway",
+                "database"
+            ],
+            "anomaly_count": 3,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-11T10:00:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T12:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T13:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 50,
+            "start": "2023-10-11T17:00:00+00:00",
+            "end": "2023-10-11T17:00:00+00:00",
+            "duration_minutes": 0.0,
+            "overall_severity": "warning",
+            "affected_metrics": [
+                "memory_usage",
+                "disk_usage",
+                "cpu_usage",
+                "error_rate",
+                "temperature_celsius",
+                "io_wait",
+                "latency_ms"
+            ],
+            "services_degraded": [
+                "api_gateway"
+            ],
+            "anomaly_count": 1,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-11T17:00:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "cpu_usage",
+                        "memory_usage",
+                        "latency_ms",
+                        "disk_usage",
+                        "error_rate",
+                        "temperature_celsius",
+                        "io_wait",
+                        "api_gateway"
+                    ],
+                    "services_degraded": [
+                        "api_gateway"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 51,
+            "start": "2023-10-11T19:30:00+00:00",
+            "end": "2023-10-11T20:30:00+00:00",
+            "duration_minutes": 60.0,
+            "overall_severity": "critical",
+            "affected_metrics": [
+                "error_rate"
+            ],
+            "services_degraded": [
+                "cache",
+                "database"
+            ],
+            "anomaly_count": 2,
+            "anomaly_events": [
+                {
+                    "timestamp": "2023-10-11T19:30:00+00:00",
+                    "severity": "warning",
+                    "affected_metrics": [
+                        "error_rate",
+                        "cache"
+                    ],
+                    "services_degraded": [
+                        "cache"
+                    ]
+                },
+                {
+                    "timestamp": "2023-10-11T20:30:00+00:00",
+                    "severity": "critical",
+                    "affected_metrics": [
+                        "database"
+                    ],
+                    "services_degraded": [
+                        "database"
+                    ]
+                }
+            ]
+        }
+    ],
+    "recommendations": [
+        {
+            "category": "Performance",
+            "severity": "Critical",
+            "action": "Optimiser la charge CPU via une r\u00e9partition plus efficace des processus aux heures de pointe.",
+            "details": "La charge CPU a atteint un pic de 99%, entra\u00eenant une d\u00e9gradation des services. Une meilleure r\u00e9partition des t\u00e2ches peut r\u00e9duire cette surcharge.",
+            "estimated_impact": "R\u00e9duction de la latence de 15% pendant les heures de pointe."
+        },
+        {
+            "category": "Scalabilit\u00e9",
+            "severity": "Critical",
+            "action": "Augmenter la capacit\u00e9 de la m\u00e9moire et du disque.",
+            "details": "Les pics m\u00e9moires (jusqu'\u00e0 92%) et l'usage disque (jusqu'\u00e0 97%) montrent que les ressources actuelles sont presque satur\u00e9es. Passer \u00e0 un stockage SSD plus rapide ou ajouter plus de RAM pourrait am\u00e9liorer significativement les performances du syst\u00e8me.",
+            "estimated_impact": "R\u00e9duction des pannes syst\u00e8me de 30% et am\u00e9lioration de l'acc\u00e8s en lecture/\u00e9criture."
+        },
+        {
+            "category": "Infrastructure",
+            "severity": "Critical",
+            "action": "Mettre en place un syst\u00e8me de surveillance proactive pour la temp\u00e9rature des serveurs.",
+            "details": "La temp\u00e9rature interne des serveurs a atteint 89\u00b0C, approchant des niveaux critiques pouvant affecter la fiabilit\u00e9 des composants.",
+            "estimated_impact": "R\u00e9duction des d\u00e9faillances mat\u00e9rielles de 20%, garantissant ainsi la stabilit\u00e9 du syst\u00e8me."
+        },
+        {
+            "category": "Syst\u00e8me",
+            "severity": "High",
+            "action": "R\u00e9viser la configuration de la base de donn\u00e9es pour am\u00e9liorer sa r\u00e9silience et r\u00e9duire les temps d'arr\u00eat.",
+            "details": "Avec 59 incidents caus\u00e9s par une base de donn\u00e9es hors ligne, il est crucial d'ajuster les param\u00e8tres de la base de donn\u00e9es pour am\u00e9liorer sa disponibilit\u00e9 et sa tol\u00e9rance aux pannes.",
+            "estimated_impact": "R\u00e9duction des temps d'arr\u00eat de 50% et am\u00e9lioration de la continuit\u00e9 des services."
+        },
+        {
+            "category": "S\u00e9curit\u00e9",
+            "severity": "High",
+            "action": "Impl\u00e9menter une strat\u00e9gie de gestion des erreurs pour r\u00e9duire le taux d'erreurs des requ\u00eates API.",
+            "details": "Un taux d'erreur \u00e9lev\u00e9 avec un pic \u00e0 13% lors des incidents critiques peut signifier des failles potentielles dans la gestion des sessions ou des connexions.",
+            "estimated_impact": "Diminution du taux d'erreur \u00e0 5% et am\u00e9lioration de l'exp\u00e9rience utilisateur."
+        },
+        {
+            "category": "Optimisation",
+            "severity": "Medium",
+            "action": "Analyser et optimiser les routes de l'API Gateway.",
+            "details": "37 incidents rapportent des ralentissements sur l'API Gateway, sugg\u00e9rant une surcharge de requ\u00eates. Une optimisation des routes et une analyse des logs pourraient apporter des am\u00e9liorations visibles.",
+            "estimated_impact": "Am\u00e9lioration de la vitesse de r\u00e9ponse des API de 25%."
+        }
+    ]
+}
